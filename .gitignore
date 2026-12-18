@@ -4,3 +4,5 @@ __pycache__/
 .pytest_cache/
 
 docs/plan-fase1.md
+docs/plan-fase2.md
+/video
