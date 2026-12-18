@@ -40,7 +40,6 @@ El detalle formal está en [`restricciones.md`](restricciones.md).
 
 ```text
 data/       CSV sintéticos de entrada y escenarios generados (data/escenarios/)
-docs/       Informe y planes de trabajo
 solver/     Paquete Python: carga y validación, modelo CP-SAT, verificación y CLI
 web/        Web interactiva (Next.js): grillas por cohorte, profesor y aula
 notebook.ipynb    Notebook original de Colab (modelo y análisis de sensibilidad)
